@@ -27,7 +27,7 @@ candle-transformers = "0.11.0"
 # default-features = false: same reasoning as reqwest below — avoid
 # native-tls/openssl-sys, which is entirely absent from the Docker image.
 hf-hub = { version = "0.5", default-features = false, features = ["ureq"] }
-tokenizers = "0.23.2"
+tokenizers = "1.0.0"
 # `rust_crypto` rather than `aws_lc_rs`: no C toolchain in the build, and
 # without one of the two, verification panics at the first request.
 jsonwebtoken = { version = "12.0.0", features = ["rust_crypto"] }
@@ -50,4 +50,4 @@ uuid = { version = "1.26.1", features = ["v4", "serde"] }
 # Throwaway RSA key pairs, so access verification is tested against real
 # signatures instead of a key fixture committed to the repository.
 base64 = "0.23"
-rsa = { version = "0.9", features = ["getrandom"] }
+rsa = { version = "0.10", features = ["getrandom"] }
